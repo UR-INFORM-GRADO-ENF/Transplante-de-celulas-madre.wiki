@@ -3,6 +3,6 @@ Como objetivo del artículo se puede decir que es combencer a la gente de que do
 Durante todo el artículo se va explicando los diferentes procesos que hay que seguir para cnseguir un buen trasplante.
 [trasplante de células madre sanguíneas y de médula ósea ](https://github.com/UR-INFORM-GRADO-ENF/Transplante-de-celulas-madre/blob/master/PS40S_Blood%20Marrow_SPA_6_16%20Reprint.pdf)
 
-
+Gentezumab es un tipo de terapia dirigido a disminiur el riesgo de recaída en la enfermedad leucemia mieloide aguda. El estudio con este fármaco consistió en organizar 2 grupos, 1 de los cuales se sometería a un tratamiento especifico para combatir la enfermedad mientras el segundo grupo, añadiría al tratamiento la terapia con gentrezumab,un conjugado de un anticuerpo(el cual reconoce a la proteína CD33 en las células tumorales y se une a una toxina mediante enlace químico) y un fármaco. Posteriormente se compararían los resultados, en los cuales se pudo observar, que tanto la media de supervivencia sin complicaciones fue mayor en el grupo de pacientes sometidos a la terapia experimental previamente dicha. A su vez se pudo comprobar que la tasa de muertes relacionadas con el tratamiento no aumentó con la incorporación del medicamento. 
 [Efecto de gentuzmamb](https://github.com/UR-INFORM-GRADO-ENF/Transplante-de-celulas-madre/blob/master/Articulo%202.PNG)
 [Efecto de gentuzmamb 2](https://github.com/UR-INFORM-GRADO-ENF/Transplante-de-celulas-madre/blob/master/Art%C3%ADculo%202%20(2).PNG)
