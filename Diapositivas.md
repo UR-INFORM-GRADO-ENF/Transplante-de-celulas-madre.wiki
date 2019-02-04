@@ -8,3 +8,10 @@ He elegido estas diapositivas porque me parecen que dan una información muy int
 ![Sintomas de la leucemia mieloide aguda](https://github.com/UR-INFORM-GRADO-ENF/Transplante-de-celulasmadre/blob/master/foto%203(2).JPG)
 He elegido estas diapositivas porque es muy importante saber que es la leucemia y que hay varios tipos de leucemias que ni si quiera sabía de su existencia. Además como el tema de nuestro trabajo se centraba en la leucemia mieloide aguda que es muy frecuente, me parece interesante saber más de ella. También he elegido la diapositiva de los sintomas de la leucemia, porque conocerlos nos puede llevar a un diagnostico efectivo y adecuado.
 
+
+
+![Donantes de sangre](https://github.com/UR-INFORM-GRADO-ENF/Transplante-de-celulas-madre/blob/master/Foto%201(3).jpg)
+![diferencias entre las células de la médula ósea y las del cordón umbilical](https://github.com/UR-INFORM-GRADO-ENF/Transplante-de-celulas-madre/blob/master/Foto%202(3).jpg)
+En mi opinión, esta diapositiva es una de las más importantes porque nos muestra como ha ido evolucionando la ciencia de la salud. Como bien se puede observar hoy en día se pueden obtener las células madre por 3 diferentes técnicas, lo cual hace unos pocos años no era posible. Las técnicas cada vez mejoran mas y gracias al gran trabajo que se hace en la investigación, hoy en día se pueden curar muchas más personas que tengan alguna enfermedad que afecta a la médula espinal porque hay más técnicas para la obtención de las células madre.
+Por otro lado, desde mi punto de vista creo que es un dato importante la diferencia de las células madre obtenidas de distintas zonas del cuerpo respecto a la efectividad del trasplante.
+
